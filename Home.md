@@ -1,1 +1,1 @@
-This might eventually contain some docs… for now just a [discussion page on the design of flags](../Design-of-flags).
+This might eventually contain some docs… for now just a [discussion page on the design of flags](https://github.com/cdlm/clap-st/wiki/Design-of-flags).
